@@ -8,7 +8,7 @@ export function Header() {
         <div className="flex h-16 items-center justify-between px-6">
           <div className="flex items-center gap-4">
             <SidebarTrigger />
-            <span className="text-2xl font-light tracking-[0.15em] text-foreground">ZARA</span>
+            <span className="text-2xl font-light tracking-[0.15em] text-foreground">BMNKU</span>
           </div>
           <ThemeToggle />
         </div>

@@ -1,4 +1,4 @@
-import { Home, LogIn, UserPlus } from 'lucide-react';
+import { Home, LogIn, UserPlus, Users } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 import {
   Sidebar,
@@ -21,14 +21,9 @@ const items = [
     icon: Home,
   },
   {
-    title: 'Sign In',
-    url: '/signin',
-    icon: LogIn,
-  },
-  {
-    title: 'Sign Up',
-    url: '/signup',
-    icon: UserPlus,
+    title: 'Students',
+    url: '/students',
+    icon: Users,
   },
 ];
 
