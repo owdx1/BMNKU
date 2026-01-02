@@ -8,6 +8,7 @@ export default defineConfig({
   renderer: {
     resolve: {
       alias: {
+        '@': resolve('.'),
         '@renderer': resolve('src/renderer/src')
       }
     },
